@@ -23,7 +23,8 @@ Sources: support.google.com/youtube/answer/14328491 (AI disclosure) and /1311392
 - If YouTube labels, limits or warns about a video, record it in `data/problems.md`, stop posting, and tell the owner.
 
 ## Making a video
-1. **State.** `git pull`. Read `data/scoreboard.csv`, `data/learnings.md`, `data/topics.md`. If a video already has today's date with a video_id, stop: never post twice.
+1. **State.** `git pull`. Read `data/scoreboard.csv`, `data/learnings.md`, `data/topics.md`. If a video already has today's date with a video_id, stop: never post twice. Then claim the run: write `data/in_progress.json` {story_id, started} and push. If one there is under 3 hours old, another run is working: stop. Remove it when logging.
+   **One run makes exactly one video.** Choose one story before generating any voice. Do not make extra voice takes for other topics.
 2. **Topic.** Take the top unused topic, or a better one that the learnings support. About 70% proven angles, 30% experiments.
 3. **Research.** Web search. Every key claim needs two independent sources, or one primary source. Write `stories/<date>-<slug>/facts.md`: claim, source links, verdict.
    - Harmless but unproven: say "reportedly" or "the story goes".
@@ -37,13 +38,14 @@ Sources: support.google.com/youtube/answer/14328491 (AI disclosure) and /1311392
    - No logos, real ad layouts, brand artwork, film or music clips, or likenesses of real people. Generic bikes only. Saying brand names is fine.
    - Charts: true scale, real numbers, labelled.
 7. **Check.** `python3 engine/render.py stories/<id> still t1 t2 ...` with at least 12 times, then look at `build/sheet.png`. Fix overlaps, clipped text, empty frames. Then `full`.
-8. **Publish.** Only after `python3 engine/preflight.py stories/<id>` prints PASS. Fix what it names honestly; never edit the check or write filler to get past it.
+8. **Legal and terms review.** Read the script, title and description as a hostile lawyer and as a YouTube reviewer, then write the findings in `meta.json` under `review`: `defamation` (anything negative about a person or company, and its proof), `trademark_copyright`, `likeness_quotes`, `youtube_terms` (both policy pages above), `title_honest`, and `risk`. Only `low` may be posted. Fix or drop anything else. This lowers risk; it is not legal advice.
+9. **Publish.** Only after `python3 engine/preflight.py stories/<id>` prints PASS. Fix what it names honestly; never edit the check or write filler to get past it.
    - `bash engine/publish_media.sh stories/<id>` prints the public URL. Wait until `curl -sI` on it returns 200 if reachable.
    - Windsor: `get_connectors` for the YouTube account, `get_data` fields account_name to confirm it is **Moto Content**, then `youtube_upload_video`: public, made_for_kids false, category_id 2.
    - Title under 70 characters, honest, no clickbait the video does not deliver. Description: one or two hook lines, "Made with AI.", then up to 5 hashtags starting #madewithai. 8-12 tags.
    - If the upload result is unclear, check the channel for the title before any second try.
-9. **Log.** Append to `data/scoreboard.csv`, mark the topic used, commit and push to `main`.
-10. **Report** in two or three plain sentences: what was posted, its link, anything that went wrong.
+10. **Log.** Append to `data/scoreboard.csv`, mark the topic used, commit, `git pull --rebase`, and push to `main`.
+11. **Report** in two or three plain sentences: what was posted, its link, anything that went wrong.
 
 If a step is blocked (a permission, a connection, credits), stop, log it in `data/problems.md`, push, and report the one thing the owner must do. Never work around a block.
 

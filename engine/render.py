@@ -16,6 +16,8 @@ def page(p):
     pg.evaluate("async()=>{for(const f of ['Anton','Archivo Black'])await document.fonts.load('50px \"'+f+'\"')}")
     pg.add_script_tag(content=f'const STORY={json.dumps(st)},WORDS={json.dumps(words)};\n{js}')
     if err: sys.exit('JS error: '+'; '.join(err))
+    gap=pg.evaluate("()=>{const s=[...S].sort((a,b)=>a[0]-b[0]);let t=0;for(const x of s){if(x[0]-t>.02)return 'no scene between '+t+' and '+x[0];t=Math.max(t,x[1])}return t<STORY.duration-.02?'no scene after '+t:''}")
+    if gap: sys.exit('Scene gap: '+gap)
     return b,pg
 J="t=>{draw(t);return cv.toDataURL('image/jpeg',.93).slice(23)}"
 m=sys.argv[2]

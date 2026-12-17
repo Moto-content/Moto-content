@@ -13,6 +13,10 @@ need(m.get('disclosure_review')=='animated-nonrealistic','disclosure_review must
 need(len(m.get('takeaway',''))>30,'takeaway: say what a viewer learns that is our own point, not a retelling')
 f=rd(D+'/facts.md');rows=[l for l in f.splitlines() if l.startswith('|')][2:]
 need(len(rows)>=4 and len(set(re.findall(r'https?://([^/\s)]+)',f)))>=2,'facts.md needs 4+ claims and 2+ different source sites')
+# legal and terms review: each answer is a real finding about THIS video
+rv=m.get('review',{})
+for k in ('defamation','trademark_copyright','likeness_quotes','youtube_terms','title_honest'): need(len(str(rv.get(k,'')))>=25,f'meta.json review.{k}: write what was checked and found')
+need(rv.get('risk')=='low','review.risk must honestly be "low"; otherwise change the story or drop it')
 norm=lambda s:re.findall(r"[a-z0-9']+",re.sub(r'\[.*?\]','',s).lower())
 def grams(s,n=5): w=norm(s);return {tuple(w[i:i+n]) for i in range(len(w)-n+1)}
 lines=lambda s:{l.strip() for l in s.splitlines() if len(l.strip())>60}
@@ -21,6 +25,15 @@ for o in glob.glob(R+'/stories/*'):
     if os.path.abspath(o)==D: continue
     x=len(a&grams(rd(o+'/script.txt')))/max(1,len(a));y=len(b&lines(rd(o+'/scenes.js')))/max(1,len(b))
     need(x<.05,f'script repeats {os.path.basename(o)} ({x:.0%})');need(y<.15,f'scenes reuse {os.path.basename(o)} ({y:.0%})')
+# voice, captions and script must agree
+import difflib,numpy as np
+w=json.loads(rd(D+'/words.json') or '[]')
+if w and os.path.exists(D+'/voice.mp3'):
+    sc=norm(rd(D+'/script.txt'));cp=norm(' '.join(x['w'] for x in w));r=difflib.SequenceMatcher(None,sc,cp,autojunk=False).ratio();need(r>.85,f'captions differ from the script ({r:.0%} match)')
+    au=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',D+'/voice.mp3','-ac','1','-ar','16000','-f','s16le','-']),np.int16)/32768;T=len(au)/16000
+    on=[np.sqrt(np.mean(au[int(x['a']*16000):max(int(x['b']*16000),int(x['a']*16000)+800)]**2) or 0)>.012 if x['a']<T else False for x in w];need(np.mean(on)>.92,f'only {np.mean(on):.0%} of captions fall on speech')
+    need(w[-1]['b']<=T+.3 and 0<=st.get('duration',0)-T<1.5,f'video length {st.get("duration")} does not fit the voice {T:.1f}s')
+else: need(False,'voice.mp3 or words.json missing')
 v=D+'/build/video.mp4'
 if os.path.exists(v):
     d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v]));need(abs(d-st.get('duration',0))<.3,'length differs from story.json');need(os.path.getsize(v)<95e6,'over 95 MB')
