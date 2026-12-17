@@ -32,6 +32,8 @@ if w and os.path.exists(D+'/voice.mp3'):
     sc=norm(rd(D+'/script.txt'));cp=norm(' '.join(x['w'] for x in w));r=difflib.SequenceMatcher(None,sc,cp,autojunk=False).ratio();need(r>.85,f'captions differ from the script ({r:.0%} match)')
     au=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',D+'/voice.mp3','-ac','1','-ar','16000','-f','s16le','-']),np.int16)/32768;T=len(au)/16000
     on=[np.sqrt(np.mean(au[int(x['a']*16000):max(int(x['b']*16000),int(x['a']*16000)+800)]**2) or 0)>.012 if x['a']<T else False for x in w];need(np.mean(on)>.92,f'only {np.mean(on):.0%} of captions fall on speech')
+    from join import load,bad_cuts
+    bc=bad_cuts(load(D+'/voice.mp3'));need(not bc,f'speech is chopped at {bc} s (sounds like a stutter); rejoin the takes with engine/join.py')
     need(w[-1]['b']<=T+.3 and 0<=st.get('duration',0)-T<1.5,f'video length {st.get("duration")} does not fit the voice {T:.1f}s')
 else: need(False,'voice.mp3 or words.json missing')
 v=D+'/build/video.mp4'

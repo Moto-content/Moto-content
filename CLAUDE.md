@@ -53,7 +53,7 @@ If a step is blocked (a permission, a connection, credits), stop, log it in `dat
 ## Extra notes for the weekly long video
 Learned from an unposted 7:49 sample made on 2026-12-16. All steps above still apply, including facts, review and preflight.
 - Length: the sample's 1,331 words ran 7:49. Write 1,450-1,650 words in about 11 chapters, each ending on a question or turn that pulls into the next.
-- Voice: record 3-5 chapters per take, then join the takes and shift each word list by the length of the audio before it. Use the transcription fallback in step 5.
+- Voice: record 3-5 chapters per take, then join them only with `python3 engine/join.py stories/<id> plan.json` (format at the top of the file). Never cut audio on word timestamps: they run late, and on 2026-12-16 that left the start of the next word behind at six joins, which the owner heard as stutters. `preflight.py` fails on chopped speech. Use the transcription fallback in step 5.
 - `story.json`: add `"long":1` (still grain, smaller file) and `"bitrate":"1300k"`. The finished file must stay under 95 MB; 7:49 came to 88 MB with 160k audio, so use about 1100k for 9-10 minutes.
 - Scenes: about 75. Start each one from the spoken phrase it illustrates, looked up in `WORDS`, not from typed times, and make the lookup fail loudly if the phrase is missing.
 - Rendering: about 4.5 minutes per 7,000 frames with two processes. Use `render.py story part <from> <to> <file>` in four parts, two at a time, in the foreground, then join with ffmpeg concat `-c copy` and add `build/mix.wav` to make `build/video.mp4`, the file preflight checks.
