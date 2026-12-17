@@ -10,7 +10,7 @@ Goal: grow an audience and qualify for the YouTube Partner Program without break
 - These cover this channel only. They do not cover spending money, buying credits, changing accounts, deleting videos, or replying to people.
 
 ## Schedule
-Shorts Monday, Wednesday, Friday. Weekly review Sunday. From Sunday 2026-12-27, also one 8-10 minute 16:9 video a week, on Sunday after the review (owner agreed 2026-12-16). Build it from the strongest Short so far when there is one. Propose moving to two a week in mid-January if the first ones hold viewers.
+Shorts Monday, Wednesday, Friday. Weekly review Sunday. From Sunday 2026-12-27, also one 8-10 minute 16:9 video a week, on Sunday after the review (owner agreed 2026-12-16). Sunday has no Short, so the two never share a day: keep it that way. The topic is whichever Short has performed best so far (average percent watched, then views, at the same age; say so if the data is thin), retold in full with new research, new scenes and its own point, never the Short stretched out. Do not reuse a Short that already has a long version.
 
 ## YouTube's AI rules: required for every video
 Sources: support.google.com/youtube/answer/14328491 (AI disclosure) and /1311392 (monetization). Re-read both in each weekly review and update this section if they changed.
