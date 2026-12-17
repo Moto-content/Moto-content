@@ -1,5 +1,5 @@
 # Channel bio
-True motorcycle stories, told in under a minute.
+True motorcycle stories, told fast.
 
 How tiny bikes beat giants, how famous brands nearly died, and the stubborn people who built machines nobody believed in.
 
