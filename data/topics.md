@@ -3,7 +3,7 @@ Ideas only. Every claim still has to be checked.
 - [ ] How Harley-Davidson's own executives bought the company back in 1981
 - [ ] How Ducati went from radios to racing
 - [ ] Why Triumph collapsed, and the man who rebuilt it
-- [ ] Burt Munro and the 1920 Indian he kept rebuilding
+- [x] Burt Munro and the 1920 Indian he kept rebuilding (told as: the record that was added up wrong)
 - [ ] Britten V1000: the superbike built in a garage
 - [ ] How Royal Enfield survived in India after England closed it
 - [ ] Why the Kawasaki H2 750 triple got its fierce reputation
