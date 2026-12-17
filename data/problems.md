@@ -8,3 +8,6 @@ The Short task ran again at 18:47 Chicago time, outside its 15:43 schedule. The 
 
 ## 2026-12-16: Third Short run on the same day stopped (no action needed)
 The Short task started again at about 18:48 Chicago time, a minute after the stopped run above was logged. Same cause, same result: the Honda Short already has today's date, so nothing was claimed, generated or uploaded. Checked the scheduled tasks: there is only one Short task, so there is no duplicate. Both stopped runs happened outside its 15:43 schedule.
+
+## 2026-12-16: Extra Short not made, permission file missing (owner action only if an extra video is wanted)
+The run's start note said `data/extra_run.md` records permission for one extra video today. That file is not on `main` or in any branch's history; checked twice, about two minutes apart. With no record of the exception, the "never post twice" rule stands. Nothing was claimed, generated or uploaded. To allow it: add and push that file (with the date it covers), or change the rule in step 1 of "Making a video", then run the task again.
