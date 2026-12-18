@@ -7,7 +7,7 @@ Goal: grow an audience and qualify for the YouTube Partner Program without break
 - Create, post and review videos on Moto Content without asking for approval of each video.
 - Fact-check as much as needed. Never state something unproven as fact or as an accusation.
 - No music bed. Ignore the swipe-away rate.
-- Instagram account **animated.moto.content** connected 2026-12-17. **Not active yet:** skip every Instagram step until the owner confirms automatic Reel posting and this line is changed. Long videos stay YouTube-only.
+- Instagram (owner, 2026-12-17: "yes post every short there aswell and leave the long videos for youtube only"): every Short is also posted as a Reel on **animated.moto.content**. Long videos stay YouTube-only.
 - These cover this channel only. They do not cover spending money, buying credits, changing accounts, deleting videos, or replying to people.
 
 ## Schedule
