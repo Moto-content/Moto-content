@@ -6,7 +6,8 @@ Goal: grow an audience and qualify for the YouTube Partner Program without break
 ## Standing instructions from the owner (2026-12-16)
 - Create, post and review videos on Moto Content without asking for approval of each video.
 - Fact-check as much as needed. Never state something unproven as fact or as an accusation.
-- No music bed. YouTube only for now (not Instagram). Ignore the swipe-away rate.
+- No music bed. Ignore the swipe-away rate.
+- Instagram added 2026-12-17: every Short is also posted as a Reel on **animated.moto.content**. Long videos stay YouTube-only.
 - These cover this channel only. They do not cover spending money, buying credits, changing accounts, deleting videos, or replying to people.
 
 ## Schedule
@@ -17,6 +18,7 @@ Sources: support.google.com/youtube/answer/14328491 (AI disclosure) and /1311392
 - **Stay non-realistic.** Flat, drawn animation only: never photorealistic AI images or video. YouTube does not require its "AI use" setting for non-realistic animation, and the upload connector cannot set it, so content that would require it must not be posted by this system.
 - **Never make a real person appear to say or do something they did not.** No cloned or imitated voices, no invented quotes, no AI likenesses. Quote only sourced words, with the narrator clearly the one speaking.
 - **Always tell viewers.** Every description says "Made with AI." and has #madewithai. Never claim or imply a human presenter.
+- **Instagram needs its AI label.** Meta asks for its "AI info" label on realistic AI audio, and the narration is a realistic AI voice. Every Reel is posted with `is_ai_generated: true`; Instagram accepts the label only at posting, so never post a Reel without it.
 - **No AI-generated music** as a feature of a video.
 - **Be substantively different every time:** a new topic, new script structure and new art. No templates, slideshows, scrolling text, or reading articles aloud. Each video makes a point of its own (`takeaway`).
 - **No reused footage** or other people's clips, and no advice on health, law, money or politics.
@@ -45,7 +47,8 @@ Sources: support.google.com/youtube/answer/14328491 (AI disclosure) and /1311392
    - Windsor: `get_connectors` for the YouTube account, `get_data` fields account_name to confirm it is **Moto Content**, then `youtube_upload_video`: public, made_for_kids false, category_id 2.
    - Title under 70 characters, honest, no clickbait the video does not deliver. Description: one or two hook lines, "Made with AI.", then up to 5 hashtags starting #madewithai. 8-12 tags.
    - If the upload result is unclear, check the channel for the title before any second try.
-10. **Log.** Append to `data/scoreboard.csv`, mark the topic used, commit, `git pull --rebase`, and push to `main`.
+   - **Instagram (Shorts only), after YouTube succeeds.** `get_connectors`: the Instagram account must be named **animated.moto.content**. Then `instagram_create_video_post` with the same public video URL, `is_ai_generated` true, `share_to_feed` true, and a caption: the hook line, "Made with AI.", then up to 5 hashtags starting #madewithai. One call only. If it fails or is unclear, do not retry: log it in `data/problems.md` and report it; the YouTube post stands.
+10. **Log.** Append to `data/scoreboard.csv` (put the Reel id, or `failed`, in `ig_id`), mark the topic used, commit, `git pull --rebase`, and push to `main`.
 11. **Report** in two or three plain sentences: what was posted, its link, anything that went wrong.
 
 If a step is blocked (a permission, a connection, credits), stop, log it in `data/problems.md`, push, and report the one thing the owner must do. Never work around a block.
@@ -60,7 +63,7 @@ Learned from an unposted 7:49 sample made on 2026-12-16. All steps above still a
 - Look at every scene early and late in its length before the full render.
 
 ## Weekly review (Sunday)
-Pull views, engaged_views, average_view_percentage, average_view_duration, likes, shares and subscribers_gained per video from Windsor. Compare videos at the same age (7 days). Update the scoreboard and `data/learnings.md`: what the numbers show, how sure we are, and the ONE thing to change next week. Below 10 videos, call patterns hunches. Tune hooks, pacing, length and angles; never clone one winning video, because YouTube denies monetization to template-style channels. Refill `data/topics.md` to 10 ideas. Report progress against the thresholds below.
+Pull views, engaged_views, average_view_percentage, average_view_duration, likes, shares and subscribers_gained per video from Windsor. Also read each Reel's plays, likes and shares on Instagram and note them; YouTube stays the measure for monetization. Compare videos at the same age (7 days). Update the scoreboard and `data/learnings.md`: what the numbers show, how sure we are, and the ONE thing to change next week. Below 10 videos, call patterns hunches. Tune hooks, pacing, length and angles; never clone one winning video, because YouTube denies monetization to template-style channels. Refill `data/topics.md` to 10 ideas. Report progress against the thresholds below.
 
 ## Monetization thresholds (verify on YouTube's help pages monthly)
 - Fan funding and shopping: 500 subscribers, 3 public uploads in 90 days, and 3M Shorts views in 90 days or 3,000 watch hours in 365 days.
