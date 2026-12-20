@@ -1,5 +1,34 @@
 # Learnings
 
+## Review 2026-12-20 (3 Shorts, 2 to 4 days old)
+**Numbers.** YouTube analytics only run to 2026-12-18, so these are partial totals, not 7-day figures. The channel counter shows 658 views, more than the 539 in the per-video rows, which also points to the lag.
+
+| Short | Length | Views | Engaged | Avg % watched | Avg s watched | Likes | Shares | Subs |
+|---|---|---|---|---|---|---|---|---|
+| Honda (failure first, chronological) | 53 s | 59 | 20 | 96.8% | 48 s | 1 | 0 | 0 |
+| Munro (impossible fact, number puzzle) | 51 s | 174 | 67 | 60.5% | 34 s | 3 | 0 | 0 |
+| Harley (reversal, tariff chart) | 48 s | 306 | 172 | 56.1% | 29 s | 4 | 0 | 0 |
+
+Harley's 306 views all came on 2026-12-18, within about 2 hours of posting; Munro had 126 on its first (partial) day, Honda 25 on its first 13 minutes plus 28 the next day. Instagram Reel (Harley only): 154 plays, 120 accounts reached, 1 like, 0 shares, 18.3 s average watch (about 38% of 48 s). 0 followers there.
+
+**What it suggests (hunches, 3 videos).**
+- Reach is rising with each upload: 59, then 174, then 306 views. That is most likely YouTube testing a new channel more widely, not the content getting better.
+- Shorter did not raise percent watched. The 48 s Harley Short held the lowest share (56%) and the fewest seconds (29 s). The 40-45 s goal was never actually reached, so length is still untested.
+- The Short with the plainest story and fewest numbers (Honda) held viewers best, the two built on numbers and a chart held about 60% and 56%. Honda's figure rests on only 59 views (its first day passed 100%, which means replays), so it may not hold.
+- Engaged views as a share of views went up: 34%, 39%, 56%.
+- No likes-to-subscriber conversion yet: 0 subscribers from 539 counted views.
+
+**How sure we are.** Low. Three videos, different ages, partial data. 7-day figures are due 2026-12-23 (Honda), 12-24 (Munro) and 12-25 (Harley); the 2026-12-27 review should use those.
+
+**The ONE change for next week: at most one spoken number per Short.** Tell the story through people and machines, put any one key figure on screen once, and drop the sums and charts. This tests the Honda-versus-numbers hunch and should also bring scripts down toward 40-45 s, since spoken numbers ran long before.
+
+**Long video on 2026-12-27.** On today's partial data, Honda leads on average percent watched (96.8%) but has the fewest views. The 12-27 run must choose with 7-day figures and say the data is thin.
+
+**Progress.** 0 of 500 subscribers (fan funding), 0 of 1,000 (ads). About 660 Shorts views in 90 days of 3M (fan funding) and 20M (ads). 3 public uploads in 90 days: that part of the fan-funding bar is met.
+
+## Rules check 2026-12-20
+Not done. The three YouTube help pages (AI disclosure, monetization policies, eligibility) could not be opened: the page-reading permission request timed out with nobody there to answer it. The playbook stays as it was. See `problems.md`.
+
 ## Review 2026-12-16 (1 video, under 1 hour old)
 **Numbers.** Honda pilot: 13 views, 1 like, 0 comments, 0 subscribers. YouTube Analytics has no data yet for percent watched, engaged views, shares or subscribers gained; it usually lags a day or more. Nothing here says whether the video worked.
 

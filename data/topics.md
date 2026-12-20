@@ -10,3 +10,5 @@ Ideas only. Every claim still has to be checked.
 - [ ] How Vespa came out of an aircraft factory
 - [ ] The Dakar Rally and the BMW GS
 - [ ] How Suzuki's GSX-R750 changed sport bikes
+- [ ] Why Moto Guzzi built its own wind tunnel in 1950
+- [ ] How the first Isle of Man TT in 1907 came from Britain's road speed limit
