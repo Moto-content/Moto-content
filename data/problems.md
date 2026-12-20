@@ -12,6 +12,6 @@ The Short task started again at about 18:48 Chicago time, a minute after the sto
 ## 2026-12-16: Extra Short not made, permission file missing (owner action only if an extra video is wanted)
 The run's start note said `data/extra_run.md` records permission for one extra video today. That file is not on `main` or in any branch's history; checked twice, about two minutes apart. With no record of the exception, the "never post twice" rule stands. Nothing was claimed, generated or uploaded. To allow it: add and push that file (with the date it covers), or change the rule in step 1 of "Making a video", then run the task again.
 
-## 2026-12-20: Weekly rules check not done (owner action: allow the help pages, or nothing)
+## 2026-12-20: Weekly rules check not done (resolved the same day)
 The weekly review must re-read YouTube's AI disclosure page (support.google.com/youtube/answer/14328491), the monetization policies (/1311392) and the eligibility page (/72851). All three fetches failed because the permission request to open them timed out with nobody there to approve it. Nothing was worked around, and the playbook was not changed. Owner: approve reading support.google.com pages for this scheduled task (or run one review live and approve them) so future reviews can check the rules. Posting is not stopped: no label, limit or warning has been seen.
-
+Resolved: the owner allowed reading every platform's rules before each post. The pages were read later on 2026-12-20 (see `rules.md`), and the playbook now checks them before every post, with a 7-day grace if a page cannot be read.

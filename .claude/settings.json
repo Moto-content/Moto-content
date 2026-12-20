@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:support.google.com)",
+      "WebFetch(domain:blog.youtube)",
+      "WebFetch(domain:creators.instagram.com)",
+      "WebFetch(domain:help.instagram.com)",
+      "WebFetch(domain:transparency.meta.com)",
+      "WebFetch(domain:about.fb.com)",
+      "WebFetch(domain:www.meta.com)",
+      "WebSearch"
+    ]
+  }
+}

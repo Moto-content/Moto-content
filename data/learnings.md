@@ -27,7 +27,7 @@ Harley's 306 views all came on 2026-12-18, within about 2 hours of posting; Munr
 **Progress.** 0 of 500 subscribers (fan funding), 0 of 1,000 (ads). About 660 Shorts views in 90 days of 3M (fan funding) and 20M (ads). 3 public uploads in 90 days: that part of the fan-funding bar is met.
 
 ## Rules check 2026-12-20
-Not done. The three YouTube help pages (AI disclosure, monetization policies, eligibility) could not be opened: the page-reading permission request timed out with nobody there to answer it. The playbook stays as it was. See `problems.md`.
+Done later the same day, with the owner present. Nothing on YouTube or Instagram forbids what the channel does. New: Instagram (2026-12-02) removes unlabelled realistic AI posts from recommendations, so the AI label stays on every Reel; Reels must be 3 minutes or less with no watermarks; the 2027 YouTube thresholds in the playbook are confirmed on YouTube's own pages. Summary and sources in `rules.md`. From now on the rules are checked before every post.
 
 ## Review 2026-12-16 (1 video, under 1 hour old)
 **Numbers.** Honda pilot: 13 views, 1 like, 0 comments, 0 subscribers. YouTube Analytics has no data yet for percent watched, engaged views, shares or subscribers gained; it usually lags a day or more. Nothing here says whether the video worked.

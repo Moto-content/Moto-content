@@ -13,12 +13,21 @@ Goal: grow an audience and qualify for the YouTube Partner Program without break
 ## Schedule
 Shorts Monday, Wednesday, Friday. Weekly review Sunday. From Sunday 2026-12-27, also one 8-10 minute 16:9 video a week, on Sunday after the review (owner agreed 2026-12-16). Sunday has no Short, so the two never share a day: keep it that way. The topic is whichever Short has performed best so far (average percent watched, then views, at the same age; say so if the data is thin), retold in full with new research, new scenes and its own point, never the Short stretched out. Do not reuse a Short that already has a long version.
 
+## Rules check before every post (owner, 2026-12-20)
+The owner has allowed reading each platform's rules before every post, so the channel stays in good standing without asking him: "I allow access for you to read all my accounts profiles rules before each post ... Don't ask me about this again."
+- **When.** In every Short run, long-video run and weekly review, before any upload.
+- **What.** Open every page listed in `data/rules.md` (YouTube AI disclosure, monetization and eligibility; Instagram originality, recommendations and AI labelling for Shorts runs). First run a WebSearch for each page's title so the links come from search results, then read them through WebFetch (the web-fetch agent). Reading a page this way is ordinary tool use, not a subagent doing the work.
+- **Compare** with `data/rules.md`. If nothing changed, update its date. If something changed, update `data/rules.md` and this playbook, and apply the change to the video being made. If the change forbids what this video does, do not post it: log it in `data/problems.md` and tell the owner.
+- **If pages cannot be read** (blocked, timed out): post only if `data/rules.md` shows a full check under 7 days old, and note the missed check in `data/problems.md`. Otherwise do not post: log it and tell the owner.
+- Never ask the owner for approval to read these pages.
+
 ## YouTube's AI rules: required for every video
-Sources: support.google.com/youtube/answer/14328491 (AI disclosure) and /1311392 (monetization). Re-read both in each weekly review and update this section if they changed.
+Sources and current summary: `data/rules.md`.
 - **Stay non-realistic.** Flat, drawn animation only: never photorealistic AI images or video. YouTube does not require its "AI use" setting for non-realistic animation, and the upload connector cannot set it, so content that would require it must not be posted by this system.
 - **Never make a real person appear to say or do something they did not.** No cloned or imitated voices, no invented quotes, no AI likenesses. Quote only sourced words, with the narrator clearly the one speaking.
 - **Always tell viewers.** Every description says "Made with AI." and has #madewithai. Never claim or imply a human presenter.
-- **Instagram needs its AI label.** Meta asks for its "AI info" label on realistic AI audio, and the narration is a realistic AI voice. Every Reel is posted with `is_ai_generated: true`; Instagram accepts the label only at posting, so never post a Reel without it.
+- **Instagram needs its AI label.** Meta asks for its "AI info" label on realistic AI audio, and the narration is a realistic AI voice. Every Reel is posted with `is_ai_generated: true`; Instagram accepts the label only at posting, so never post a Reel without it. Since 2026-12-02 Instagram removes unlabelled realistic AI posts from recommendations, and repeat offenders' whole profiles.
+- **Instagram reach rules.** Reels 3 minutes or less, no watermarks or channel stamps burned into the video, no blurry or low-quality renders, never the same Reel twice.
 - **No AI-generated music** as a feature of a video.
 - **Be substantively different every time:** a new topic, new script structure and new art. No templates, slideshows, scrolling text, or reading articles aloud. Each video makes a point of its own (`takeaway`).
 - **No reused footage** or other people's clips, and no advice on health, law, money or politics.
@@ -42,7 +51,7 @@ Sources: support.google.com/youtube/answer/14328491 (AI disclosure) and /1311392
    - Charts: true scale, real numbers, labelled.
 7. **Check.** `python3 engine/render.py stories/<id> still t1 t2 ...` with at least 12 times, then look at `build/sheet.png`. Fix overlaps, clipped text, empty frames. Then `full`.
 8. **Legal and terms review.** Read the script, title and description as a hostile lawyer and as a YouTube reviewer, then write the findings in `meta.json` under `review`: `defamation` (anything negative about a person or company, and its proof), `trademark_copyright`, `likeness_quotes`, `youtube_terms` (both policy pages above), `title_honest`, and `risk`. Only `low` may be posted. Fix or drop anything else. This lowers risk; it is not legal advice.
-9. **Publish.** Only after `python3 engine/preflight.py stories/<id>` prints PASS. Fix what it names honestly; never edit the check or write filler to get past it.
+9. **Publish.** Only after the rules check above is done for this run and `python3 engine/preflight.py stories/<id>` prints PASS. Fix what it names honestly; never edit the check or write filler to get past it.
    - `bash engine/publish_media.sh stories/<id>` prints the public URL. Wait until `curl -sI` on it returns 200 if reachable.
    - Windsor: `get_connectors` for the YouTube account, `get_data` fields account_name to confirm it is **Moto Content**, then `youtube_upload_video`: public, made_for_kids false, category_id 2.
    - Title under 70 characters, honest, no clickbait the video does not deliver. Description: one or two hook lines, "Made with AI.", then up to 5 hashtags starting #madewithai. 8-12 tags.
@@ -65,9 +74,10 @@ Learned from an unposted 7:49 sample made on 2026-12-16. All steps above still a
 ## Weekly review (Sunday)
 Pull views, engaged_views, average_view_percentage, average_view_duration, likes, shares and subscribers_gained per video from Windsor. Also read each Reel's plays, likes and shares on Instagram and note them; YouTube stays the measure for monetization. Compare videos at the same age (7 days). Update the scoreboard and `data/learnings.md`: what the numbers show, how sure we are, and the ONE thing to change next week. Below 10 videos, call patterns hunches. Tune hooks, pacing, length and angles; never clone one winning video, because YouTube denies monetization to template-style channels. Refill `data/topics.md` to 10 ideas. Report progress against the thresholds below.
 
-## Monetization thresholds (verify on YouTube's help pages monthly)
+## Monetization thresholds (checked 2026-12-20; details in `data/rules.md`)
 - Fan funding and shopping: 500 subscribers, 3 public uploads in 90 days, and 3M Shorts views in 90 days or 3,000 watch hours in 365 days.
 - Ads, for new applicants from 2027-02-01: 1,000 subscribers and 20M Shorts views in 90 days or 8,000 watch hours in 365 days. The application itself is the owner's to submit.
+- Once in the program, from 2027-02-01: 10M Shorts views in 90 days to earn from Shorts ads; to stay active, 2 long videos or 5 Shorts every 90 days (or the watch-hour or view minimums). Members must accept the new terms in YouTube Studio by 2027-01-31: tell the owner if the channel joins before then.
 
 ## This repository is public
 No keys, emails, account ids or private data in any file or commit.
