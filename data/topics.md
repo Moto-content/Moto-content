@@ -7,7 +7,7 @@ Ideas only. Every claim still has to be checked.
 - [ ] Britten V1000: the superbike built in a garage
 - [ ] How Royal Enfield survived in India after England closed it
 - [ ] Why the Kawasaki H2 750 triple got its fierce reputation
-- [ ] How Vespa came out of an aircraft factory
+- [x] How Vespa came out of an aircraft factory (told as: the designer who hated motorcycles)
 - [ ] The Dakar Rally and the BMW GS
 - [ ] How Suzuki's GSX-R750 changed sport bikes
 - [ ] Why Moto Guzzi built its own wind tunnel in 1950
