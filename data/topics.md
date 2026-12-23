@@ -11,4 +11,4 @@ Ideas only. Every claim still has to be checked.
 - [ ] The Dakar Rally and the BMW GS
 - [ ] How Suzuki's GSX-R750 changed sport bikes
 - [ ] Why Moto Guzzi built its own wind tunnel in 1950
-- [ ] How the first Isle of Man TT in 1907 came from Britain's road speed limit
+- [x] How the first Isle of Man TT in 1907 came from Britain's road speed limit (told as: a famous race created by a speed limit)
