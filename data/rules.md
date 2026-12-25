@@ -2,7 +2,7 @@
 
 Each run before posting re-reads the pages below and compares them with this file. Update the date and any changed line. This is a summary for our own use, not legal advice.
 
-**Last full check: 2026-12-23** (Short run). Re-read: YouTube /14328491, /1311392, /72851, /12843009, /72857 and the YouTube blog post of 2026-08-10 on the 2027 changes; Instagram original-content guidelines, recommendations-eligibility blog, TechCrunch 2026-12-02, TechRepublic (AI-generated profile label, 2026-09-02) and Digital Trends 2026-12-02. All readable. No change that affects this channel. Digital Trends says realistic AI audio also needs Meta's label; we already label every Reel. The AI-profile label applies to profiles whose presented person is AI-generated; this account presents no persona. Previous full check: 2026-12-21.
+**Last full check: 2026-12-25** (Short run). Re-read: YouTube /14328491, /1311392, /72851, /12843009, /72857 and the YouTube blog post of 2026-08-10 on the 2027 changes; Instagram original-content guidelines, recommendations-eligibility blog, TechCrunch 2026-12-02, Digital Trends 2026-12-02 and TechRepublic (AI-generated profile label). All readable except the two help.instagram.com pages (as before). No change that affects this channel; nothing on these pages is dated after mid-December 2026. Previous full check: 2026-12-23.
 
 ## YouTube
 - AI disclosure, https://support.google.com/youtube/answer/14328491
