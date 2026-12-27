@@ -12,3 +12,6 @@ Ideas only. Every claim still has to be checked.
 - [ ] How Suzuki's GSX-R750 changed sport bikes
 - [x] Why Moto Guzzi built its own wind tunnel in 1950 (told as: an enemy nobody could see)
 - [x] How the first Isle of Man TT in 1907 came from Britain's road speed limit (told as: a famous race created by a speed limit)
+- [ ] The Brough Superior and the riders who called it the best (told through George Brough)
+- [ ] How the Honda CB750 made "superbike" a common word
+- [ ] Why BSA and Triumph's 750 triples arrived just after the CB750

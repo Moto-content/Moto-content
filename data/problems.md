@@ -18,3 +18,13 @@ Resolved: the owner allowed reading every platform's rules before each post. The
 
 ## 2026-12-21: Two rule pages not readable in the pre-post check (no action needed unless it repeats)
 YouTube's /12843009 page (fetch permission not granted in time) and Instagram's AI-profile-label blog post (server error) could not be read. Everything else was read and showed no change; the 2027 YouTube numbers were confirmed on YouTube's own blog post instead. The last full check is from 2026-12-20, within the 7-day grace, so the Short was posted.
+
+## 2026-12-27: Windsor.ai YouTube quota used up; weekly long video not made (owner: see below)
+The weekly review could read the YouTube channel counter once, then every per-video request failed: "The daily YouTube API quota of Windsor.ai is used up. Google resets it at midnight Pacific Time." Tried three times. Instagram data loaded normally.
+- The weekly review used Instagram numbers only. The YouTube 7-day figures for all six Shorts are still missing.
+- The long video was not made. Its YouTube upload needs the same quota, and its topic is chosen on YouTube percent watched. Making it anyway would spend voice credits on a video this run could not post, and Monday is a Short day, which the playbook keeps separate. No ElevenLabs credits were used and nothing was uploaded.
+- Owner: if this repeats, the Windsor plan's YouTube quota may be shared or too small (ask Windsor.ai; Claude will not change or buy plans). To get this week's long video, re-run the weekly task after midnight Pacific on a day that has no Short (Tuesday or Thursday), or wait for next Sunday.
+
+## 2026-12-27: Channel shows 5 videos, 6 were posted (check needed)
+The YouTube channel counter returned video_count 5. The scoreboard has six public Shorts (sImNmkoGADk, 51lgVT4cEqk, 6z57BTZIfA4, mYe5PI9VVAw, nCrw1BJv7GU, 2df-Wirvl5g). It may only be a lagging count, which is common. Could not check each video because of the quota. Owner: check in YouTube Studio that all six are public with no warning; the next run will check too when the quota allows. Posting stays allowed: no label, limit or warning has been seen.
+

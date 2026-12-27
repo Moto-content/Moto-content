@@ -1,5 +1,32 @@
 # Learnings
 
+## Review 2026-12-27 (6 Shorts; YouTube numbers missing)
+**Numbers.** Windsor.ai's daily YouTube API quota was used up, so no per-video YouTube figures could be read (tried three times). Google resets it at midnight Pacific. The 7-day figures for Honda, Munro and Harley were due this week and are still missing; they must be saved before each video is 30 days old (Honda: 2027-01-15). The channel counter that did load shows 1 subscriber and 5 videos (6 were posted; see `problems.md`).
+
+Instagram Reels, lifetime to 2026-12-27:
+
+| Reel | Length | Views | Reach | Likes | Shares | Avg watch |
+|---|---|---|---|---|---|---|
+| Harley (reversal, tariff chart) | 48 s | 156 | 122 | 1 | 0 | 18.3 s (38%) |
+| Vespa (contradiction about a person) | 49 s | 1,572 | 1,129 | 38 | 3 | 31.3 s (64%) |
+| TT (law creates its opposite) | 43 s | 153 | 121 | 2 | 0 | 17.8 s (41%) |
+| Guzzi (invisible enemy) | 45 s | 128 | 119 | 3 | 0 | 15.3 s (34%) |
+
+1 Instagram follower.
+
+**What it suggests (hunches, 4 Reels, Instagram only).**
+- Vespa is the only clear outlier: about 10 times the reach, the longest watch in seconds and as a share, and most of the likes and all of the shares. It is also the only Short built around one person, opening on a contradiction about him ("the man who designed the Vespa hated motorcycles").
+- That matches the 2026-12-20 hunch: the plainest, people-led story (Honda) held best on YouTube, and the number-led ones less.
+- Zero or one spoken number (Vespa, TT, Guzzi) did not by itself lift TT or Guzzi, so fewer numbers is not enough on its own.
+- Shorter did not help: the two shortest (43 s, 45 s) held the fewest seconds.
+- One outlier can be luck (one recommendation push). Low confidence.
+
+**The ONE change for next week: open each Short on a person and a contradiction about them.** Keep the one-spoken-number limit. The topic is still the machine or event, told through the one person at its centre. Check it on YouTube once its numbers can be read.
+
+**Long video: not made this week.** The upload uses the same exhausted YouTube quota, and the playbook picks the topic on YouTube's percent watched, which could not be read. Instagram points to Vespa, the 12-20 YouTube data to Honda; the next long-video run must decide with YouTube 7-day figures.
+
+**Progress.** 1 of 500 subscribers (fan funding), 1 of 1,000 (ads). Shorts views in 90 days: YouTube unknown this week (about 660 at the 12-20 count), far from 3M and 20M. 6 public uploads in 90 days: that part of the fan-funding bar is met.
+
 ## Review 2026-12-20 (3 Shorts, 2 to 4 days old)
 **Numbers.** YouTube analytics only run to 2026-12-18, so these are partial totals, not 7-day figures. The channel counter shows 658 views, more than the 539 in the per-video rows, which also points to the lag.
 

@@ -2,6 +2,8 @@
 
 Each run before posting re-reads the pages below and compares them with this file. Update the date and any changed line. This is a summary for our own use, not legal advice.
 
+**YouTube pages re-read 2026-12-27** (weekly review, no post): /14328491, /1311392, /72851, /12843009 and TechCrunch 2026-07-20 on the inauthentic-content clarification. No change that affects this channel. Instagram pages not re-read: no Reel was posted. Note: /72851 still shows the current entry numbers (4,000 hours or 10M Shorts views) and points to /12843009 for the 2027 ones.
+
 **Last full check: 2026-12-25** (Short run). Re-read: YouTube /14328491, /1311392, /72851, /12843009, /72857 and the YouTube blog post of 2026-08-10 on the 2027 changes; Instagram original-content guidelines, recommendations-eligibility blog, TechCrunch 2026-12-02, Digital Trends 2026-12-02 and TechRepublic (AI-generated profile label). All readable except the two help.instagram.com pages (as before). No change that affects this channel; nothing on these pages is dated after mid-December 2026. Previous full check: 2026-12-23.
 
 ## YouTube
