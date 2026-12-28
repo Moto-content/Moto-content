@@ -2,7 +2,7 @@ Ideas only. Every claim still has to be checked.
 - [x] Honda Super Cub in America
 - [x] How Harley-Davidson's own executives bought the company back in 1981 (told as: the tariff it asked to end early)
 - [ ] How Ducati went from radios to racing
-- [ ] Why Triumph collapsed, and the man who rebuilt it
+- [x] Why Triumph collapsed, and the man who rebuilt it (told as: the house builder who saved Triumph)
 - [x] Burt Munro and the 1920 Indian he kept rebuilding (told as: the record that was added up wrong)
 - [ ] Britten V1000: the superbike built in a garage
 - [ ] How Royal Enfield survived in India after England closed it

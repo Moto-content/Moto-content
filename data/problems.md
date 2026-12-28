@@ -28,3 +28,6 @@ The weekly review could read the YouTube channel counter once, then every per-vi
 ## 2026-12-27: Channel shows 5 videos, 6 were posted (check needed)
 The YouTube channel counter returned video_count 5. The scoreboard has six public Shorts (sImNmkoGADk, 51lgVT4cEqk, 6z57BTZIfA4, mYe5PI9VVAw, nCrw1BJv7GU, 2df-Wirvl5g). It may only be a lagging count, which is common. Could not check each video because of the quota. Owner: check in YouTube Studio that all six are public with no warning; the next run will check too when the quota allows. Posting stays allowed: no label, limit or warning has been seen.
 
+
+## 2026-12-28: Channel video count now matches (resolved)
+The YouTube channel counter returned video_count 6 before today's upload, matching the six Shorts on the scoreboard, so the 2026-12-27 figure of 5 was a lagging count. No label, limit or warning seen.
