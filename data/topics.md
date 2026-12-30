@@ -4,7 +4,7 @@ Ideas only. Every claim still has to be checked.
 - [ ] How Ducati went from radios to racing
 - [x] Why Triumph collapsed, and the man who rebuilt it (told as: the house builder who saved Triumph)
 - [x] Burt Munro and the 1920 Indian he kept rebuilding (told as: the record that was added up wrong)
-- [ ] Britten V1000: the superbike built in a garage
+- [x] Britten V1000: the superbike built in a garage (told as: he took on the factories from a shed; made 2026-12-30, waiting to post)
 - [ ] How Royal Enfield survived in India after England closed it
 - [ ] Why the Kawasaki H2 750 triple got its fierce reputation
 - [x] How Vespa came out of an aircraft factory (told as: the designer who hated motorcycles)

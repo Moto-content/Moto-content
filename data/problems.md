@@ -31,3 +31,10 @@ The YouTube channel counter returned video_count 5. The scoreboard has six publi
 
 ## 2026-12-28: Channel video count now matches (resolved)
 The YouTube channel counter returned video_count 6 before today's upload, matching the six Shorts on the scoreboard, so the 2026-12-27 figure of 5 was a lagging count. No label, limit or warning seen.
+
+## 2026-12-30: One YouTube rule page not readable before posting (no action needed unless it repeats)
+YouTube's eligibility page /72851 could not be read (fetch permission not answered in time). Every other page was read and showed no change. The last full check is 2026-12-28, within the 7-day grace, so the Short was posted. Next run should try /72851 and /12843009 again.
+
+## 2026-12-30: Short made and checked but not posted, Windsor.ai YouTube quota used up (waiting, no action needed unless it repeats)
+The Britten Short passed every check (facts, review, rules check, preflight PASS, media URL 200). The stats snapshot read for 4 Shorts worked at the start of the run; about 15 minutes later the channel-name check before upload failed: "The daily YouTube API quota of Windsor.ai is used up. Google resets it at midnight Pacific Time." The channel could not be confirmed as Moto Content, so no upload was tried and no Reel was posted (a Reel waits for YouTube). The video is kept on branch media-short-wait and in `data/waiting_short.json`; the Thursday 2026-12-31 catch-up run posts it. 381 ElevenLabs credits used.
+- Owner: this is the second time (also 2026-12-27) that the quota ran out on a run day. The quota may be shared with other Windsor users or too small for this plan; ask Windsor.ai if it keeps happening (Claude will not change or buy plans).

@@ -1,1 +1,5 @@
 read_date,story_id,video_id,format,age_days,views,engaged_views,avg_pct,avg_s,likes,shares,subs,ig_views,ig_reach,ig_likes,ig_shares,ig_avg_s,notes
+2026-12-30,2026-12-28-triumph,D5hx0wm4x5M,short,2,54,22,41.3,19.1,1,0,0,120,105,1,0,8.9,"YouTube Analytics usually lags 1-2 days, so YouTube figures may be partial"
+2026-12-30,2026-12-23-tt,nCrw1BJv7GU,short,7,1510,823,67.1,31.9,22,0,1,153,121,2,0,17.8,"YouTube Analytics may lag 1-2 days"
+2026-12-30,2026-12-25-guzzi,2df-Wirvl5g,short,5,166,61,55.5,26.6,3,0,0,128,119,3,0,15.3,"2-day snapshot missed (rule started 2026-12-30), taken at real age 5; YouTube may lag 1-2 days"
+2026-12-30,2026-12-21-vespa,mYe5PI9VVAw,short,9,223,110,62.8,31.1,6,0,0,1572,1129,38,3,31.3,"7-day snapshot missed (rule started 2026-12-30), taken at real age 9; YouTube may lag 1-2 days"
