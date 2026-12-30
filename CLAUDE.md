@@ -11,7 +11,15 @@ Goal: grow an audience and qualify for the YouTube Partner Program without break
 - These cover this channel only. They do not cover spending money, buying credits, changing accounts, deleting videos, or replying to people.
 
 ## Schedule
-Shorts Monday, Wednesday, Friday. Weekly review Sunday. From Sunday 2026-12-27, also one 8-10 minute 16:9 video a week, on Sunday after the review (owner agreed 2026-12-16). Sunday has no Short, so the two never share a day: keep it that way. The topic is whichever Short has performed best so far (average percent watched, then views, at the same age; say so if the data is thin), retold in full with new research, new scenes and its own point, never the Short stretched out. Do not reuse a Short that already has a long version.
+Shorts Monday, Wednesday, Friday. Weekly review Sunday. From Sunday 2026-12-27, also one 8-10 minute 16:9 video a week, on Sunday after the review (owner agreed 2026-12-16). Sunday has no Short, so the two never share a day: keep it that way. The topic is whichever Short has performed best so far, judged on the stored snapshots in `data/stats.csv` (average percent watched, then views, at the same age; say so if the data is thin). Pick it from stored data, not from a fresh pull on Sunday, retold in full with new research, new scenes and its own point, never the Short stretched out. Do not reuse a Short that already has a long version.
+
+## Stats snapshots (owner, 2026-12-30)
+Stats are read a few at a time through the week, not all on Sunday, so no single day uses much of Windsor's YouTube allowance.
+- **When.** At the start of every Short run (Mon, Wed, Fri) and the weekly review (Sun), after `git pull` and before any voice or upload.
+- **What.** For each video that is 2 days old or 7 days old today (by its posting date) and has no row for that age in `data/stats.csv`, read its YouTube figures from Windsor with one `get_data` call filtered to those videos, and its Reel figures on Instagram. With Shorts two days apart, this is usually the Short from the last run (2-day) and the one from a week ago (7-day). If a snapshot day was missed, take it on the next run and record the real age.
+- **Store** one row per video per age in `data/stats.csv`: read_date, story_id, video_id, format, age_days, views, engaged_views, avg_pct, avg_s, likes, shares, subs, ig_views, ig_reach, ig_likes, ig_shares, ig_avg_s, notes. Leave a cell empty if it could not be read (empty is not zero), and say why in notes. Commit it with the run.
+- **If Windsor refuses** (quota, error): note it in that row's notes and in `data/problems.md`, and carry on with the run. A failed stats read never stops a Short. Try that snapshot again on the next run.
+- Compare videos only at the same age: 2-day with 2-day, 7-day with 7-day.
 
 ## Rules check before every post (owner, 2026-12-20)
 The owner has allowed reading each platform's rules before every post, so the channel stays in good standing without asking him: "I allow access for you to read all my accounts profiles rules before each post ... Don't ask me about this again."
@@ -34,7 +42,7 @@ Sources and current summary: `data/rules.md`.
 - If YouTube labels, limits or warns about a video, record it in `data/problems.md`, stop posting, and tell the owner.
 
 ## Making a video
-1. **State.** `git pull`. Read `data/scoreboard.csv`, `data/learnings.md`, `data/topics.md`. If a video already has today's date with a video_id, stop: never post twice. Then claim the run: write `data/in_progress.json` {story_id, started} and push. If one there is under 3 hours old, another run is working: stop. Remove it when logging.
+1. **State.** `git pull`. Read `data/scoreboard.csv`, `data/stats.csv`, `data/learnings.md`, `data/topics.md`. Take the day's stats snapshots (see "Stats snapshots"). If a video already has today's date with a video_id, stop: never post twice. Then claim the run: write `data/in_progress.json` {story_id, started} and push. If one there is under 3 hours old, another run is working: stop. Remove it when logging.
    **One run makes exactly one video.** Choose one story before generating any voice. Do not make extra voice takes for other topics.
 2. **Topic.** Take the top unused topic, or a better one that the learnings support. About 70% proven angles, 30% experiments.
 3. **Research.** Web search. Every key claim needs two independent sources, or one primary source. Write `stories/<date>-<slug>/facts.md`: claim, source links, verdict.
@@ -72,7 +80,7 @@ Learned from an unposted 7:49 sample made on 2026-12-16. All steps above still a
 - Look at every scene early and late in its length before the full render.
 
 ## Weekly review (Sunday)
-Pull views, engaged_views, average_view_percentage, average_view_duration, likes, shares and subscribers_gained per video from Windsor. Also read each Reel's plays, likes and shares on Instagram and note them; YouTube stays the measure for monetization. Compare videos at the same age (7 days). Update the scoreboard and `data/learnings.md`: what the numbers show, how sure we are, and the ONE thing to change next week. Below 10 videos, call patterns hunches. Tune hooks, pacing, length and angles; never clone one winning video, because YouTube denies monetization to template-style channels. Refill `data/topics.md` to 10 ideas. Report progress against the thresholds below.
+Take today's snapshots (see "Stats snapshots"), then work from `data/stats.csv`: views, engaged_views, average_view_percentage, average_view_duration, likes, shares and subscribers_gained per video, and each Reel's plays, likes and shares; YouTube stays the measure for monetization. Do not re-read the whole channel's per-video stats; one channel-level read for the subscriber count is enough. Compare videos at the same age (2 days and 7 days). Update the scoreboard and `data/learnings.md`: what the numbers show, how sure we are, and the ONE thing to change next week. Below 10 videos, call patterns hunches. Tune hooks, pacing, length and angles; never clone one winning video, because YouTube denies monetization to template-style channels. Refill `data/topics.md` to 10 ideas. Report progress against the thresholds below.
 
 ## Monetization thresholds (checked 2026-12-20; details in `data/rules.md`)
 - Fan funding and shopping: 500 subscribers, 3 public uploads in 90 days, and 3M Shorts views in 90 days or 3,000 watch hours in 365 days.
