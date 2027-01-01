@@ -3,3 +3,7 @@ read_date,story_id,video_id,format,age_days,views,engaged_views,avg_pct,avg_s,li
 2026-12-30,2026-12-23-tt,nCrw1BJv7GU,short,7,1510,823,67.1,31.9,22,0,1,153,121,2,0,17.8,"YouTube Analytics may lag 1-2 days"
 2026-12-30,2026-12-25-guzzi,2df-Wirvl5g,short,5,166,61,55.5,26.6,3,0,0,128,119,3,0,15.3,"2-day snapshot missed (rule started 2026-12-30), taken at real age 5; YouTube may lag 1-2 days"
 2026-12-30,2026-12-21-vespa,mYe5PI9VVAw,short,9,223,110,62.8,31.1,6,0,0,1572,1129,38,3,31.3,"7-day snapshot missed (rule started 2026-12-30), taken at real age 9; YouTube may lag 1-2 days"
+2027-01-01,2026-12-25-guzzi,2df-Wirvl5g,short,7,168,61,55.5,26.6,3,0,0,128,119,3,0,15.3,"YouTube Analytics may lag 1-2 days"
+2027-01-01,2026-12-16-honda,sImNmkoGADk,short,16,63,20,96.8,48,1,0,0,,,,,,"7-day snapshot missed (quota 2026-12-27), taken at real age 16; no Reel (made before Instagram posting began)"
+2027-01-01,2026-12-17-munro,51lgVT4cEqk,short,15,202,79,56.6,31.9,3,0,0,,,,,,"7-day snapshot missed (quota 2026-12-27), taken at real age 15; no Reel (made before Instagram posting began)"
+2027-01-01,2026-12-18-harley,6z57BTZIfA4,short,14,421,228,68.2,33.4,6,0,0,156,122,1,0,18.3,"7-day snapshot missed (quota 2026-12-27), taken at real age 14"

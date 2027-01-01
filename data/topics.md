@@ -8,7 +8,7 @@ Ideas only. Every claim still has to be checked.
 - [ ] How Royal Enfield survived in India after England closed it
 - [ ] Why the Kawasaki H2 750 triple got its fierce reputation
 - [x] How Vespa came out of an aircraft factory (told as: the designer who hated motorcycles)
-- [ ] The Dakar Rally and the BMW GS
+- [x] The Dakar Rally (told as: Thierry Sabine got lost in the Sahara, then made a race across it; 2027-01-01). The BMW GS angle is still unused
 - [ ] How Suzuki's GSX-R750 changed sport bikes
 - [x] Why Moto Guzzi built its own wind tunnel in 1950 (told as: an enemy nobody could see)
 - [x] How the first Isle of Man TT in 1907 came from Britain's road speed limit (told as: a famous race created by a speed limit)

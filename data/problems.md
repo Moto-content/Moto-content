@@ -41,3 +41,6 @@ The Britten Short passed every check (facts, review, rules check, preflight PASS
 
 ## 2026-12-31: Britten Short posted by the catch-up run (resolved)
 The waiting Short from 2026-12-30 was posted today: the rules check was complete, preflight PASSED on the published file, the media URL returned 200 and the channel was confirmed as Moto Content. YouTube NUxTuuE6a1o, Reel 17883097923650367 (AI label on). `data/waiting_short.json` removed. The branch media-short-wait is kept, because the video is served from it.
+
+## 2027-01-01: One Instagram rule page not readable before posting (no action needed unless it repeats)
+creators.instagram.com/blog/ai-generated-profile-label returned a server error again (also 2026-12-28). Every other page was read and showed no change; TechRepublic's report on the same announcement was read instead. The last full check is 2026-12-31, within the 7-day grace, so the Short was posted.
